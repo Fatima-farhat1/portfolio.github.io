@@ -1,6 +1,6 @@
 /* --- YOUR EXISTING TYPED.JS CODE --- */
 var typed = new Typed(".text", {
-    strings: ["Frontend Developer ", "Backend Developer"],
+    strings: ["Software Engineer", "Full Stack Developer", "Angular & React Developer"],
     typeSpeed: 100,
     backSpeed: 100,
     backDelay: 1000,
